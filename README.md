@@ -90,7 +90,37 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Sleekflow Agentic Access](https://apis.io/agentic-access/sleekflow/sleekflow-agentic-access/)
+- [SleekFlow Agentic Access](https://apis.io/agentic-access/sleekflow/sleekflow-agentic-access/)
+
+#### JSON Schema (19)
+
+The data models the API reads and writes.
+
+- [AssigneeUpdate](https://apis.io/schemas/sleekflow/sleekflow-assignee-update/)
+- [Company](https://apis.io/schemas/sleekflow/sleekflow-company/)
+- [CompanyInput](https://apis.io/schemas/sleekflow/sleekflow-company-input/)
+- [Contact](https://apis.io/schemas/sleekflow/sleekflow-contact/)
+- [ContactGroup](https://apis.io/schemas/sleekflow/sleekflow-contact-group/)
+- [ContactGroupInput](https://apis.io/schemas/sleekflow/sleekflow-contact-group-input/)
+- [ContactIdList](https://apis.io/schemas/sleekflow/sleekflow-contact-id-list/)
+- [ContactInput](https://apis.io/schemas/sleekflow/sleekflow-contact-input/)
+- [ContactList](https://apis.io/schemas/sleekflow/sleekflow-contact-list/)
+- [ContactSearchRequest](https://apis.io/schemas/sleekflow/sleekflow-contact-search-request/)
+- [Conversation](https://apis.io/schemas/sleekflow/sleekflow-conversation/)
+- [ConversationWindow](https://apis.io/schemas/sleekflow/sleekflow-conversation-window/)
+- [Message](https://apis.io/schemas/sleekflow/sleekflow-message/)
+- [SendMessageRequest](https://apis.io/schemas/sleekflow/sleekflow-send-message-request/)
+- [Staff](https://apis.io/schemas/sleekflow/sleekflow-staff/)
+- [Team](https://apis.io/schemas/sleekflow/sleekflow-team/)
+- [TeamInput](https://apis.io/schemas/sleekflow/sleekflow-team-input/)
+- [Webhook](https://apis.io/schemas/sleekflow/sleekflow-webhook/)
+- [WebhookInput](https://apis.io/schemas/sleekflow/sleekflow-webhook-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sleekflow Context](https://apis.io/jsonld/sleekflow/sleekflow-context/)
 
 #### Collections (8)
 
@@ -105,31 +135,37 @@ Postman and Open Collection request collections.
 - [SleekFlow Platform Companies Staff and Teams API](https://apis.io/collections/sleekflow/open-sleekflow-staff-and-teams-api/)
 - [SleekFlow Platform Companies Webhooks API](https://apis.io/collections/sleekflow/open-sleekflow-webhooks-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SleekFlow API Rules](https://apis.io/rules/sleekflow/sleekflow-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Sleekflow Authentication](https://apis.io/security/sleekflow/sleekflow-authentication/)
-- [Sleekflow Domain Security](https://apis.io/security/sleekflow/sleekflow-domain-security/)
+- [SleekFlow Authentication](https://apis.io/security/sleekflow/sleekflow-authentication/)
+- [SleekFlow Domain Security](https://apis.io/security/sleekflow/sleekflow-domain-security/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Sleekflow Plans Pricing](https://apis.io/plans/sleekflow/sleekflow-plans-pricing/)
-- [Sleekflow Price Estimates](https://apis.io/plans/sleekflow/sleekflow-price-estimates/)
+- [SleekFlow Plans Pricing](https://apis.io/plans/sleekflow/sleekflow-plans-pricing/)
+- [SleekFlow Price Estimates](https://apis.io/plans/sleekflow/sleekflow-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Sleekflow Rate Limits](https://apis.io/rate-limits/sleekflow/sleekflow-rate-limits/)
+- [SleekFlow Rate Limits](https://apis.io/rate-limits/sleekflow/sleekflow-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Sleekflow Finops](https://apis.io/finops/sleekflow/sleekflow-finops/)
+- [SleekFlow Finops](https://apis.io/finops/sleekflow/sleekflow-finops/)
 
 ## Where to find this API
 
@@ -137,23 +173,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://sleekflow.io)
 - [Documentation](https://apidoc.sleekflow.io/docs/platform-api/nijbjgxrs4s50-sleek-flow-platform-api)
+- [Getting started](https://docs.sleekflow.io/getting-started/start-exploring)
 - [Pricing](https://sleekflow.io/whatsapp-pricing-calculator)
+- [Support](https://help.sleekflow.io/)
+- [Changelog](https://feedback.sleekflow.io/changelog)
 - [Blog](https://sleekflow.io/blog)
+- [Trust centre](https://sleekflow.io/trust-center)
+- [Terms of service](https://sleekflow.io/terms)
+- [Privacy policy](https://sleekflow.io/privacy)
+- [GitHub](https://github.com/SleekFlow)
 
 ## API Evangelist rating
 
-**Kin Score 37.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 47.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Discoverability | 73.2 |
+| Contract quality | 52.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 19.8** — agent-aware
+**Agent readiness 21.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,15 +212,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sleekflow/](https://apis.io/providers/sleekflow/).
 
